@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thank You — Anish Raheja</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="thankyou-wrapper">
+      <header class="container py-3 py-md-4">
+        <nav class="navbar p-0">
+          <a class="navbar-brand brand-name" href="./index.html">Anish Raheja</a>
+        </nav>
+      </header>
+
+      <div class="hero-border-lines"></div>
+
+      <main class="thankyou-main">
+        <!-- Thinking boy with thank you bubble -->
+        <svg class="thankyou-doodle" viewBox="0 0 400 440" xmlns="http://www.w3.org/2000/svg">
+          <!-- Thought bubble -->
+          <ellipse cx="260" cy="65" rx="110" ry="55" stroke="#2ec4b6" stroke-width="2" fill="none" opacity="0.5" />
+          <!-- Thought bubble connectors -->
+          <circle cx="190" cy="135" r="12" stroke="#2ec4b6" stroke-width="1.5" fill="none" opacity="0.45" />
+          <circle cx="175" cy="155" r="7" stroke="#2ec4b6" stroke-width="1.5" fill="none" opacity="0.4" />
+          <!-- Thank you text inside bubble -->
+          <text x="260" y="62" fill="#2ec4b6" font-family="Poppins, sans-serif" font-size="24" font-weight="800" text-anchor="middle" opacity="0.75">Thank</text>
+          <text x="260" y="88" fill="#2ec4b6" font-family="Poppins, sans-serif" font-size="24" font-weight="800" text-anchor="middle" opacity="0.75">You!</text>
+
+          <!-- Shadow on ground -->
+          <ellipse cx="140" cy="395" rx="50" ry="8" fill="#0d1520" opacity="0.5" />
+
+          <!-- Hair -->
+          <ellipse cx="140" cy="208" rx="20" ry="22" fill="#2ec4b6" />
+          <!-- Head -->
+          <ellipse cx="140" cy="221" rx="16" ry="17" fill="#f0dcc8" />
+          <!-- Body / Shirt -->
+          <path d="M125,237 Q117,268 121,313 L159,313 Q163,268 155,237 Z" fill="#e8e8e8" />
+          <!-- Left arm — hand on chin (thinking pose) -->
+          <path d="M125,246 Q110,258 113,273 Q115,278 125,273 Q133,263 137,236" stroke="#e8e8e8" stroke-width="11" fill="none" stroke-linecap="round" />
+          <!-- Hand touching chin -->
+          <circle cx="133" cy="238" r="6" fill="#f0dcc8" />
+          <!-- Right arm — relaxed at side -->
+          <path d="M155,246 Q167,268 165,293" stroke="#e8e8e8" stroke-width="11" fill="none" stroke-linecap="round" />
+          <!-- Legs — standing -->
+          <path d="M127,311 Q123,343 120,378" stroke="#2ec4b6" stroke-width="16" fill="none" stroke-linecap="round" />
+          <path d="M153,311 Q157,343 160,378" stroke="#2ec4b6" stroke-width="16" fill="none" stroke-linecap="round" />
+          <!-- Shoes -->
+          <ellipse cx="117" cy="382" rx="14" ry="6" fill="#e8e8e8" />
+          <ellipse cx="163" cy="382" rx="14" ry="6" fill="#e8e8e8" />
+        </svg>
+
+        <h1 class="thankyou-heading">Thank you for your submission!</h1>
+        <p class="thankyou-text">I will be in touch shortly. Till then take care!</p>
+        <a href="./index.html" class="btn btn-hire mt-4">Back to Home</a>
+      </main>
+    </div>
+  </body>
+</html>
